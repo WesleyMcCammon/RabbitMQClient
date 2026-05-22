@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="RabbitMQClient/RabbitMQClient.csproj" Id="24ac0f98-847a-48ab-99ec-4e807479623b" />
+  <Project Path="RabbitMQClientTest/RabbitMQClientTest.csproj" Id="30744342-d388-46e6-865f-21a629dad832" />
+  <Project Path="RabbitMQClientTestNuget/RabbitMQClientTestNuget.csproj" Id="c4fc1bce-4d5a-4137-aee5-e1699b7f167d" />
+</Solution>
